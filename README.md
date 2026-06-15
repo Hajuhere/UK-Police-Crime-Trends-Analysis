@@ -10,7 +10,9 @@ The analysis was conducted on 81,994 crime records collected between January 202
 
 ## Dataset
 
-Source: UK Police Open Data Portal
+The dataset was obtained from the UK Police Open Data Portal:
+
+https://data.police.uk/data/
 
 Police Forces Analysed:
 - Dorset
